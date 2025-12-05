@@ -1,0 +1,316 @@
+{
+  "categories": [
+    {
+      "name": "AI API ENDPOINT",
+      "items": [
+        {
+          "name": "GEMINI AI CHAT",
+          "path": "/api/ai/gemini?text=&apikey=",
+          "desc": "Chat with Gemini AI",
+          "status": "ready",
+          "params": {
+            "text": "Input text for Gemini",
+            "apikey": "Your Gemini API key"
+          }
+        },
+        {
+          "name": "AOYOAI CHAT",
+          "path": "/api/ai/aoyoai?text=",
+          "desc": "Chat dengan AoyoAI",
+          "status": "ready",
+          "params": {
+            "text": "Input teks untuk AoyoAI"
+          }
+        },
+        {
+          "name": "Venice CHAT",
+          "path": "/api/ai/venice?text=",
+          "desc": "Chat dengan Venice",
+          "status": "ready",
+          "params": {
+            "text": "Input teks untuk venice"
+          }
+        }
+      ]
+    },
+{
+  "name": "STALKER API ENDPOINT",
+  "items": [
+    {
+      "name": "GENERAL STALKER",
+      "path": "/api/stalk?query=",
+      "desc": "Stalk any social media account (auto-detect platform)",
+      "status": "ready",
+      "params": {
+        "query": "URL or @username (e.g., https://tiktok.com/@username or @username)"
+      }
+    },
+    {
+      "name": "TIKTOK STALKER",
+      "path": "/api/stalk/tiktok?username=",
+      "desc": "Stalk TikTok account",
+      "status": "ready",
+      "params": {
+        "username": "TikTok username (with or without @)"
+      }
+    },
+    {
+      "name": "INSTAGRAM STALKER (Basic)",
+      "path": "/api/stalk/instagram?username=",
+      "desc": "Stalk Instagram account - basic info",
+      "status": "ready",
+      "params": {
+        "username": "Instagram username"
+      }
+    },
+    {
+      "name": "INSTAGRAM ADVANCED",
+      "path": "/api/stalk/instagram/advanced?username=",
+      "desc": "Stalk Instagram with multiple methods",
+      "status": "ready",
+      "params": {
+        "username": "Instagram username"
+      }
+    },
+    {
+      "name": "INSTAGRAM PUBLIC TEST",
+      "path": "/api/stalk/instagram/public?username=",
+      "desc": "Test with public Instagram accounts",
+      "status": "ready",
+      "params": {
+        "username": "instagram, nasa, natgeo, taylorswift, etc."
+      }
+    },
+    {
+      "name": "TWITTER STALKER",
+      "path": "/api/stalk/twitter?username=",
+      "desc": "Stalk Twitter/X account",
+      "status": "ready",
+      "params": {
+        "username": "Twitter username"
+      }
+    }
+  ]
+},
+    {
+      "name": "DOWNLOADER API ENDPOINT",
+      "items": [
+        {
+          "name": "tiktok DOWNLOADER",
+          "path": "/api/downloader/ssstik?url=",
+          "desc": "Download videos from tiktok no wm",
+          "status": "ready",
+          "params": {
+            "url": "tiktok video URL"
+          }
+        },
+        {
+          "name": "ALL-IN-ONE DOWNLOADER",
+          "path": "/api/downloader/aio?url=",
+          "desc": "Download from all platforms (TikTok, Instagram, Twitter, YouTube, etc.)",
+          "status": "ready",
+          "params": {
+            "url": "URL from any social media platform"
+          }
+        },
+        {
+          "name": "DIRECT AIO DOWNLOAD",
+          "path": "/api/downloader/aio/direct?url=&quality=",
+          "desc": "Direct download video from any platform",
+          "status": "ready",
+          "params": {
+            "url": "Social media URL",
+            "quality": "hd_no_watermark, no_watermark, watermark (optional)"
+          }
+        },
+        {
+          "name": "MEDIA INFO ONLY",
+          "path": "/api/downloader/aio/info?url=",
+          "desc": "Get media info without downloading",
+          "status": "ready",
+          "params": {
+            "url": "Social media URL"
+          }
+        },
+        {
+          "name": "VIDEY DOWNLOADER",
+          "path": "/api/downloader/videy?url=",
+          "desc": "Download videos from videy",
+          "status": "ready",
+          "params": {
+            "url": "Videy URL"
+          }
+        },
+        {
+          "name": "PIXELDRAIN DOWNLOADER",
+          "path": "/api/downloader/pixeldrain?url=",
+          "desc": "Download file from pixeldrain",
+          "status": "ready",
+          "params": {
+            "url": "Pixeldrain URL"
+          }
+        }
+      ]
+    },
+    {
+      "name": "TOOLS API ENDPOINT",
+      "items": [
+        {
+          "name": "REMOVE BACKGROUND (Nekolabs)",
+          "path": "/api/tools/removebg?url=",
+          "desc": "Hapus background (via Nekolabs)",
+          "status": "ready",
+          "params": {
+            "url": "URL gambar"
+          }
+        },
+        {
+          "name": "REACT CHANNEL",
+          "path": "/api/tools/reactch?link=&emojis=",
+          "desc": "Reaksi ke postingan channel dengan emoji",
+          "status": "ready",
+          "params": {
+            "link": "Link channel (e.g., https://chat.whatsapp.com/xxxx)",
+            "emojis": "Emoji yang diinginkan, dipisahkan koma (e.g., 👍,🔥,❤️)"
+          }
+        },
+        {
+          "name": "AIMAGE GENERATOR (AI4Chat)",
+          "path": "/api/tools/aimage?prompt=&ratio=",
+          "desc": "Generate image from text prompt using AI4Chat (optional aspect ratio)",
+          "status": "ready",
+          "params": {
+            "prompt": "Text prompt for image generation",
+            "ratio": "Aspect ratio (default: 1:1)"
+          }
+        },
+        {
+          "name": "AIMAGE GENERATOR (MagicStudio)",
+          "path": "/api/tools/magicstudio?prompt=",
+          "desc": "Generate image from prompt using MagicStudio (Ilham API)",
+          "status": "ready",
+          "params": {
+            "prompt": "Text prompt for image generation"
+          }
+        },
+        {
+          "name": "CODE OBFUSCATOR (POST)",
+          "path": "/api/tools/obfuscate/real",
+          "desc": "Obfuscate JavaScript code using external APIs",
+          "status": "ready",
+          "method": "POST",
+          "params": {
+            "code": "JavaScript code to obfuscate",
+            "options": "Obfuscation options object"
+          },
+          "example": {
+            "code": "function hello() { console.log('Hello'); }",
+            "options": {
+              "compact": true,
+              "stringArray": true,
+              "debugProtection": false
+            }
+          }
+        },
+        {
+          "name": "ADVANCED OBFUSCATOR",
+          "path": "/api/tools/obfuscate/advanced",
+          "desc": "Obfuscate with preset levels (low, medium, high)",
+          "status": "ready",
+          "method": "POST",
+          "params": {
+            "code": "JavaScript code",
+            "preset": "low/medium/high (default: medium)"
+          }
+        },
+        {
+          "name": "TEST OBFUSCATION",
+          "path": "/api/tools/obfuscate/test",
+          "desc": "Test obfuscation with sample code",
+          "status": "ready",
+          "method": "GET"
+        },
+        {
+          "name": "DOWNLOAD OBFUSCATED",
+          "path": "/api/tools/obfuscate/download?code=",
+          "desc": "Download obfuscated code as .js file",
+          "status": "ready",
+          "params": {
+            "code": "Obfuscated code (from /obfuscate endpoint)"
+          }
+        },
+        {
+          "name": "YOUTUBE TRANSCRIPT",
+          "path": "/api/tools/yt-transcript?url=",
+          "desc": "Get YouTube video transcripts",
+          "status": "ready",
+          "params": {
+            "url": "YouTube video URL"
+          }
+        }
+      ]
+    },
+    {
+      "name": "DRAMA TOOLS",
+      "items": [
+        {
+          "name": "DRAMABOX SEARCH",
+          "path": "/api/dramabox/search?title=",
+          "desc": "Cari drama berdasarkan judul",
+          "status": "ready",
+          "params": {
+            "title": "Judul drama yang ingin dicari"
+          }
+        },
+        {
+          "name": "DRAMABOX WATCH",
+          "path": "/api/dramabox/watch?id=&chapter=",
+          "desc": "Ambil video berdasarkan ID dan chapter",
+          "status": "ready",
+          "params": {
+            "id": "ID drama",
+            "chapter": "Index chapter (default: 0)"
+          }
+        }
+      ]
+    },
+{
+  "name": "COSPLAYTELE API",
+  "items": [
+    {
+      "name": "SEARCH COSPLAY IMAGES",
+      "path": "/api/cosplaytele?q=&limit=",
+      "desc": "Search cosplay and get ALL direct image URLs",
+      "status": "ready",
+      "params": {
+        "q": "Search query (required) - character or cosplayer name",
+        "limit": "Number of results (default: 10)"
+      },
+      "example": "/api/cosplaytele?q=makima&limit=5",
+      "response_format": {
+        "success": "boolean",
+        "keyword": "search keyword",
+        "count": "number of results",
+        "results": [
+          {
+            "id": "unique id",
+            "title": "post title",
+            "profile_url": "link to post",
+            "total_images": "number of images",
+            "all_images": ["direct_image_url1", "direct_image_url2", "..."],
+            "thumbnail": "thumbnail image"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TEST ENDPOINT",
+      "path": "/api/cosplaytele/test",
+      "desc": "Test if cosplaytele scraper is working",
+      "status": "ready",
+      "example": "/api/cosplaytele/test"
+    }
+  ]
+}
+  ]
+}
